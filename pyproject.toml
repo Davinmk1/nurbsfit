@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nurbsfit"
+version = "0.1.0"
+description = "NURBS curve/surface kernel in NumPy with thin-plate-regularised surface fitting and OpenCASCADE STEP round-trip."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+authors = [{ name = "Davin Kaufmann" }]
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "build123d>=0.15,<0.16",
+]
+
+[project.optional-dependencies]
+dev = [
+    "matplotlib>=3.9",
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "NPY"]

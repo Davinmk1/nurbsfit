@@ -1,0 +1,214 @@
+{
+  "exactness": {
+    "circle_radius": 3.3306690738754696e-16,
+    "curve_knot_insertion": 3.3306690738754696e-16,
+    "curve_degree_elevation": 5.551115123125783e-16,
+    "surface_knot_insertion": 3.552713678800501e-14,
+    "surface_degree_elevation": 3.552713678800501e-14,
+    "sphere_K": 8.743006318923108e-15,
+    "sphere_H": 8.826273045769994e-15,
+    "torus_K": 5.329070518200751e-15,
+    "sphere_projection": 9.003214840319629e-16
+  },
+  "missing_patch": [
+    {
+      "surface": "saddle",
+      "n_ctrl": 8,
+      "rank_deficiency": 0,
+      "plain_max_mm": 0.18807544036334245,
+      "faired_max_mm": 0.06365240417082785,
+      "faired_wins": 5,
+      "seeds": 5
+    },
+    {
+      "surface": "saddle",
+      "n_ctrl": 10,
+      "rank_deficiency": 0,
+      "plain_max_mm": 2.254793782248922,
+      "faired_max_mm": 0.05477327827332922,
+      "faired_wins": 5,
+      "seeds": 5
+    },
+    {
+      "surface": "saddle",
+      "n_ctrl": 14,
+      "rank_deficiency": 4,
+      "plain_max_mm": 9.499868644755628,
+      "faired_max_mm": 0.057142661365937125,
+      "faired_wins": 5,
+      "seeds": 5
+    },
+    {
+      "surface": "bicubic bump",
+      "n_ctrl": 8,
+      "rank_deficiency": 0,
+      "plain_max_mm": 0.18807544036333557,
+      "faired_max_mm": 0.5102759637769724,
+      "faired_wins": 0,
+      "seeds": 5
+    },
+    {
+      "surface": "bicubic bump",
+      "n_ctrl": 10,
+      "rank_deficiency": 0,
+      "plain_max_mm": 2.2547937822489503,
+      "faired_max_mm": 0.28988523552453077,
+      "faired_wins": 5,
+      "seeds": 5
+    },
+    {
+      "surface": "bicubic bump",
+      "n_ctrl": 14,
+      "rank_deficiency": 4,
+      "plain_max_mm": 10.205544923920156,
+      "faired_max_mm": 0.25544802672422307,
+      "faired_wins": 5,
+      "seeds": 5
+    },
+    {
+      "surface": "airfoil loft",
+      "n_ctrl": 8,
+      "rank_deficiency": 0,
+      "plain_max_mm": 0.18391923453448528,
+      "faired_max_mm": 0.12263587949237503,
+      "faired_wins": 4,
+      "seeds": 5
+    },
+    {
+      "surface": "airfoil loft",
+      "n_ctrl": 10,
+      "rank_deficiency": 0,
+      "plain_max_mm": 2.256762905018139,
+      "faired_max_mm": 0.05703387331456671,
+      "faired_wins": 5,
+      "seeds": 5
+    },
+    {
+      "surface": "airfoil loft",
+      "n_ctrl": 14,
+      "rank_deficiency": 4,
+      "plain_max_mm": 9.47797556091647,
+      "faired_max_mm": 0.054810935513405316,
+      "faired_wins": 5,
+      "seeds": 5
+    },
+    {
+      "surface": "waves",
+      "n_ctrl": 8,
+      "rank_deficiency": 0,
+      "plain_max_mm": 0.18327183515722914,
+      "faired_max_mm": 0.23578991424505064,
+      "faired_wins": 2,
+      "seeds": 5
+    },
+    {
+      "surface": "waves",
+      "n_ctrl": 10,
+      "rank_deficiency": 0,
+      "plain_max_mm": 2.2572496725067466,
+      "faired_max_mm": 0.18330426852547277,
+      "faired_wins": 5,
+      "seeds": 5
+    },
+    {
+      "surface": "waves",
+      "n_ctrl": 14,
+      "rank_deficiency": 4,
+      "plain_max_mm": 9.461431017497473,
+      "faired_max_mm": 0.2363556142208361,
+      "faired_wins": 5,
+      "seeds": 5
+    }
+  ],
+  "parameter_correction": [
+    {
+      "surface": "waves",
+      "noise_mm": 0.0,
+      "orthogonal_rms_mm": [
+        0.026463317504147307,
+        0.012683239951372865,
+        0.008119483222622672,
+        0.006153080313492029,
+        0.0051519415010706,
+        0.004571047734251704
+      ],
+      "objective_monotone": true
+    },
+    {
+      "surface": "waves",
+      "noise_mm": 0.02,
+      "orthogonal_rms_mm": [
+        0.03038783986963107,
+        0.022821105093317452,
+        0.02133982876583538,
+        0.020813509795687093,
+        0.020546031876383077,
+        0.02038287332449112
+      ],
+      "objective_monotone": true
+    },
+    {
+      "surface": "airfoil loft",
+      "noise_mm": 0.0,
+      "orthogonal_rms_mm": [
+        0.029840517465026715,
+        0.01403835984164059,
+        0.00827018331353294,
+        0.005477102040986303,
+        0.0039567168596072195,
+        0.003112686573808678
+      ],
+      "objective_monotone": true
+    },
+    {
+      "surface": "airfoil loft",
+      "noise_mm": 0.02,
+      "orthogonal_rms_mm": [
+        0.02806463644873795,
+        0.021883151007283115,
+        0.020562706287202113,
+        0.02019656507739625,
+        0.020032636307733095,
+        0.019949048552132198
+      ],
+      "objective_monotone": true
+    }
+  ],
+  "step_round_trip": [
+    {
+      "surface": "saddle",
+      "valid": true,
+      "faces": 6,
+      "max_deviation_mm": 1.6450923923331058e-11,
+      "max_pole_error_mm": 1.2192715108405501e-11
+    },
+    {
+      "surface": "bicubic bump",
+      "valid": true,
+      "faces": 6,
+      "max_deviation_mm": 1.911885086520495e-11,
+      "max_pole_error_mm": 1.2202941912272364e-11
+    },
+    {
+      "surface": "airfoil loft",
+      "valid": true,
+      "faces": 6,
+      "max_deviation_mm": 2.1340988281736898e-11,
+      "max_pole_error_mm": 7.829175716765317e-13
+    },
+    {
+      "surface": "waves",
+      "valid": true,
+      "faces": 6,
+      "max_deviation_mm": 1.6922596737871066e-11,
+      "max_pole_error_mm": 1.2202919203120123e-11
+    },
+    {
+      "surface": "rational patch",
+      "valid": true,
+      "faces": 6,
+      "max_deviation_mm": 2.2382096176443156e-12,
+      "max_pole_error_mm": 4.99711383383783e-13
+    }
+  ]
+}
